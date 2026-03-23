@@ -3,4 +3,6 @@ fn{
 
 $ ./hello
 Hello World!
+
+println!("Oh");
   }
